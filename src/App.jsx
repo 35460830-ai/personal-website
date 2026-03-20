@@ -21,7 +21,7 @@ function App() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-text">
-              <h2>您好，我是张三</h2>
+              <h2>您好，我是Ryu</h2>
               <p className="subtitle">前端开发者 & UI设计师</p>
               <p className="description">
                 我专注于创建美观、响应式的网站和应用程序。热爱学习新技术，享受将创意转化为现实的过程。
